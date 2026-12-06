@@ -33,7 +33,7 @@
     "image": "./imgs/album-art6.png",
     "name": "Tidal Wave",
     "artist": "Dion Timer - Geometry Dash",
-    "audio": "./audios/tidal-wave.mp3"
+    "audio": "./audios/tidal-Wave.mp3"
   },
   {
     "image": "./imgs/album-art7.png",
@@ -99,13 +99,13 @@
     "image": "./imgs/album-art17.png",
     "name": "Amethyst",
     "artist": "WaterFlame - Geometry Dash",
-    "audio": "./audios/amethyst.mp3"
+    "audio": "./audios/Amethyst.mp3"
   },
   {
     "image": "./imgs/album-art18.png",
     "name": "Thinking Space 2",
     "artist": "CairoX - Geometry Dash",
-    "audio": "./audios/ts2.mp3"
+    "audio": "./audios/TS2.mp3"
   },
   {
     "image": "./imgs/album-art19.png",
@@ -177,10 +177,10 @@
     "image": "./imgs/album-art30.png",
     "name": "HeartBeat - Geometry Dash",
     "artist": "Krmal",
-    "audio": "./audios/heartbeat.mp3"
+    "audio": "./audios/hearbeat.mp3"
   },
   {
-    "image": "./imgs/album-art31.png",
+    "image": "./imgs/album-art31.jpeg",
     "name": "Aeternus",
     "artist": "Riot - Geometry Dash",
     "audio": "./audios/aeternus.mp3"
